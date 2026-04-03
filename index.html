@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Authentication</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.jpg">
+
+</head>
+<body>
+    <div class="main_container">
+        <div class="input_controls">
+            <input type="text" id="otp_text" readonly>
+            <button type="button" id="otp_btn">Get OTP</button>
+        </div>
+        <div class="otp_container">
+            <div class="otpbox_container">
+                <input type="text" maxlength="1" class="otp" id="otp1">
+                <input type="text" maxlength="1"  class="otp" id="otp2">
+                <input type="text" maxlength="1" class="otp" id="otp3">
+                <input type="text" maxlength="1" class="otp" id="otp4">
+                <button type="submit" id="submit_btn">Submit</button>
+            </div>
+            <p id="output_text"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
